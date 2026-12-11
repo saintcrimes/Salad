@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Salad.Core/Salad.Core.csproj" />
+  <Project Path="src/Salad.Cli/Salad.Cli.csproj" />
+  <Project Path="tests/Salad.Tests/Salad.Tests.csproj" />
+</Solution>

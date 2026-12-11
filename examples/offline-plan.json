@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "id": "example",
+  "tasks": [
+    {
+      "id": "design", "title": "Describe the interface", "objective": "Document the greeting interface.",
+      "acceptance": ["Create demo/design.md"], "dependencies": [], "provider": "fake",
+      "scope": ["demo/design.md"], "inputs": [], "deliverables": ["demo/design.md"],
+      "contextBytes": 8192, "timeoutSeconds": 60
+    },
+    {
+      "id": "checks", "title": "Describe the checks", "objective": "List expected greeting behavior.",
+      "acceptance": ["Create demo/checks.md"], "dependencies": [], "provider": "fake",
+      "scope": ["demo/checks.md"], "inputs": [], "deliverables": ["demo/checks.md"],
+      "contextBytes": 8192, "timeoutSeconds": 60
+    },
+    {
+      "id": "summary", "title": "Summarize the handoff", "objective": "Document the inputs to the greeting implementation.",
+      "acceptance": ["Create demo/summary.md referencing both prerequisites"], "dependencies": ["design", "checks"], "provider": "fake",
+      "scope": ["demo/summary.md"], "inputs": ["demo/design.md", "demo/checks.md"], "deliverables": ["demo/summary.md"],
+      "contextBytes": 8192, "timeoutSeconds": 60
+    }
+  ]
+}
